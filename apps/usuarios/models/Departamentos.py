@@ -1,7 +1,7 @@
 from django.db import models
 
 class Departamentos(models.Model):
-    departamento = models.CharField(max_length=10)
+    departamento = models.CharField(max_length=10, unique=True)
 
     creado = models.DateTimeField(auto_now_add=True)
     actualizado = models.DateTimeField(auto_now=True)
